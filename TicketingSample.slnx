@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TicketingSample.AppHost/TicketingSample.AppHost.csproj" />
+  <Project Path="TicketingSample.ServiceDefaults/TicketingSample.ServiceDefaults.csproj" />
+  <Project Path="TicketingSample/TicketingSample.csproj" />
+</Solution>
